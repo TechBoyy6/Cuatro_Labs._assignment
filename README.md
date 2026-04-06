@@ -26,18 +26,6 @@ uvicorn app.main:app --reload
 pytest -q
 ```
 
-## Streamlit UI
-
-```bash
-streamlit run streamlit_app.py
-```
-
-- Set backend base URL in sidebar (default `http://127.0.0.1:8000/api/v1`).
-- Login in the Authentication tab; token is saved in session sidebar.
-- Use Beautician, Bookings, and Admin tabs to exercise APIs quickly.
-- Booking tab can load `/beauticians/services` catalog to avoid service-name mismatch.
-- Booking tab includes `Check Availability` which calls `/bookings/availability` before creating a booking.
-
 ## Race condition check script
 
 Use this script to simulate high-concurrency booking attempts for a single service/time window:
